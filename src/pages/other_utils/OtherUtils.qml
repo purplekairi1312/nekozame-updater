@@ -104,8 +104,8 @@ AppPage {
 
                 FC.FormButtonDelegate {
                     id: steamButton
-                    text: i18n("Add Bazzite Updater to your Steam library")
-                    description: i18n("You will need to restart Steam if it is running for Bazzite Updater to appear in your library.")
+                    text: i18n("Add nekozame Updater to your Steam library")
+                    description: i18n("You will need to restart Steam if it is running for nekozame Updater to appear in your library.")
                     enabled: !OtherUtilsBackend.consoleModel.processRunning && !__ran
                     property bool __ran: false
 
@@ -113,9 +113,9 @@ AppPage {
                         OtherUtilsBackend.addToSteam(function (callback) {
                             __ran = true;
                             if (callback != 0) {
-                                showPassiveNotification(i18n("Adding Bazzite Updater to Steam Failed."), Kirigami.long, i18n("Open console") + GP.Labels.spacer + GP.Labels.north, consoleDrawer.open);
+                                showPassiveNotification(i18n("Adding nekozame Updater to Steam Failed."), Kirigami.long, i18n("Open console") + GP.Labels.spacer + GP.Labels.north, consoleDrawer.open);
                             } else {
-                                showPassiveNotification(i18n("Adding Bazzite Updater to Steam Succeeded!"), Kirigami.short);
+                                showPassiveNotification(i18n("Adding nekozame Updater to Steam Succeeded!"), Kirigami.short);
                             }
                         });
                     }

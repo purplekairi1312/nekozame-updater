@@ -146,7 +146,7 @@ void OtherUtilsBackend::addToSteam(QJSValue callback)
 
     auto onFinish = [=, this](int exit_code) {
         if (exit_code == 0)
-            m_console->newLine(i18n("If steam is open, you must restart it before Bazzite Updater will appear in your library."), Console::LogLevel::Info);
+            m_console->newLine(i18n("If steam is open, you must restart it before nekozame Updater will appear in your library."), Console::LogLevel::Info);
 
         callback.call({exit_code});
     };

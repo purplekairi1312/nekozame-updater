@@ -96,15 +96,16 @@ int main(int argc, char *argv[])
     QCoreApplication::setOrganizationName(u"UniversalBlue"_s);
 
     KAboutData aboutData(u"bazzite-updater"_s,
-                         i18n("Bazzite Updater"),
+                         i18n("nekozame Updater"),
                          QStringLiteral(BAZZITE_UPDATER_VERSION_STRING),
-                         i18n("Updating and rebasing utility for Bazzite"),
+                         i18n("Updating and rebasing utility for nekozame os"),
                          KAboutLicense::Unknown, // Can't directly set v2-or-later here
                          i18n("© 2025-2026 Robert French"),
                          i18n("This application can be used through a controller or keyboard to perform various update-related system tasks!"),
                          u"https://github.com/rfrench3/bazzite_updater"_s,
                          u"https://github.com/rfrench3/bazzite_updater/issues"_s);
     aboutData.setLicense(KAboutLicense::GPL_V2, KAboutLicense::OrLaterVersions);
+    aboutData.addCredit(u"purplekairi1312"_s, u"nekozame Updater: the nekozame os name"_s, u""_s, u"https://git.sr.ht/~purplekairi1312"_s);
     aboutData.addCredit(u"Gareth Widlansky"_s, u"Uupd integration"_s, u""_s, u"https://github.com/gerblesh"_s);
     aboutData.setDesktopFileName(FULL_APP_DOMAIN);
     KAboutData::setApplicationData(aboutData);

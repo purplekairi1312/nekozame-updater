@@ -2,7 +2,7 @@
 
 Name:           bazzite-updater
 Version:        %(cat version.txt)
-Release:        1%{?dist}
+Release:        1.nekozame%{?dist}
 Summary:        Update your Bazzite system
 
 License:        GPL-2.0-or-later

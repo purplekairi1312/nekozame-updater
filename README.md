@@ -1,3 +1,9 @@
+# nekozame Updater
+
+A fork of [Bazzite Updater](https://github.com/rfrench3/bazzite-updater) by Robert French for [nekozame os](https://git.sr.ht/~purplekairi1312/nekozame-os): the same app with nekozame's name. nekozame os points its config (`/etc/bazzite-updater/`) at nekozame's own images. Everything else, and all credit, is upstream's.
+
+---
+
 <h1>Bazzite Updater</h1>
 
 <h2 align="center">A Graphical Frontend for the updating and rebasing tools used by Bazzite, configurable for any Linux distro!</h2>

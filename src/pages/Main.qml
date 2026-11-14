@@ -17,9 +17,9 @@ import io.github.rfrench3.controllable as GP
 StatefulApp.StatefulWindow {
     id: root
 
-    title: i18nc("@title:window", "Bazzite Updater")
+    title: i18nc("@title:window", "nekozame Updater")
 
-    windowName: "Bazzite Updater"
+    windowName: "nekozame Updater"
 
     minimumWidth: Kirigami.Units.gridUnit * 20
     minimumHeight: Kirigami.Units.gridUnit * 20
@@ -222,7 +222,7 @@ StatefulApp.StatefulWindow {
                 onTriggered: root.pageStack.initialPage = Qt.resolvedUrl("AboutDataOS.qml")
             },
             Kirigami.Action {
-                text: i18n("About Bazzite Updater")
+                text: i18n("About nekozame Updater")
                 icon.name: "help-about-symbolic"
 
                 checkable: true

@@ -1,12 +1,11 @@
 # SPDX-License-Identifier: CC0-1.0
 # SPDX-FileCopyrightText: 2025 Robert French <frenchrobertm@outlook.com>
 [Desktop Entry]
-Name=Bazzite Updater
-Name[uk]=Центр оновлень Bazzite
+Name=nekozame Updater
 Comment=Update your system
 Comment[uk]=Оновлює Вашу систему
 Exec=bazzite-updater
-Icon=io.github.rfrench3.bazzite-updater
+Icon=nekozame
 Type=Application
 Terminal=false
 Categories=Qt;KDE;System;
