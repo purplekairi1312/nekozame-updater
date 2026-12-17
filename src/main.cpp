@@ -105,7 +105,7 @@ int main(int argc, char *argv[])
                          u"https://github.com/rfrench3/bazzite_updater"_s,
                          u"https://github.com/rfrench3/bazzite_updater/issues"_s);
     aboutData.setLicense(KAboutLicense::GPL_V2, KAboutLicense::OrLaterVersions);
-    aboutData.addCredit(u"purplekairi1312"_s, u"nekozame Updater: the nekozame os name"_s, u""_s, u"https://git.sr.ht/~purplekairi1312"_s);
+    aboutData.addCredit(u"purplekairi1312"_s, u"nekozame Updater: the nekozame os name"_s, u""_s, u"https://git.softnoise.space/"_s);
     aboutData.addCredit(u"Gareth Widlansky"_s, u"Uupd integration"_s, u""_s, u"https://github.com/gerblesh"_s);
     aboutData.setDesktopFileName(FULL_APP_DOMAIN);
     KAboutData::setApplicationData(aboutData);
